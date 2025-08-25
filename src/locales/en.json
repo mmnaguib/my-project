@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Welcome to My Portfolio",
+    "desc": "Frontend Developer building modern UIs",
+    "downloadCV": "Download CV",
+    "subtitle": "I design and develop modern websites with seamless user experience and interactive animation.",
+    "extra": "I use the latest technologies like React, Next.js, Tailwind, and Framer Motion to build fast, responsive web applications."
+  },
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "about": {
+    "about": "About Me",
+    "aboutDesc": "I am a front-end developer specializing in building modern, fast websites using the latest technologies. I focus on providing a seamless user experience, with an elegant, responsive design that works on all devices.",
+    "cleanCode": "Write Clean Code",
+    "cleanCodeDesc": "I write structured and scalable code using React, Next.js, and Tailwind.",
+    "responsiveDesign": "responsive Design",
+    "responsiveDesignDesc": "The websites I design work smoothly on all devices and screens",
+    "UX": "User Experience",
+    "UXDesc": "Added interactive animations and smooth interfaces that give a professional impression."
+  },
+  "contact": {
+    "contactMe": "Contact Me",
+    "send": "Send"
+  },
+  "skills": {
+    "MySkills": "My Skills"
+  },
+  "portfolio": {
+    "MyWorks": "My Projects",
+    "project": "Project",
+    "projectView": "Project View"
+  }
+}

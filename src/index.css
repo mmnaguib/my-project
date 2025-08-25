@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* لما تكون إنجليزي */
+.ltr body {
+  font-family: "Inter", sans-serif; /* خط مناسب للإنجليزي */
+}
+
+/* لما تكون عربي */
+.rtl body {
+  font-family: "Cairo", sans-serif; /* خط مناسب للعربي */
+}
+
+/* مثال: محاذاة */
+.ltr .text-dir {
+  text-align: left;
+}
+.rtl .text-dir {
+  text-align: right;
+}
